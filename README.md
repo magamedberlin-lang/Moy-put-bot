@@ -1,1 +1,2 @@
-# Moy-put-bot
+# Moy-put-bot.
+Первый запуск Moy-put-bot
